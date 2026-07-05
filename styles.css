@@ -1,0 +1,143 @@
+ /* ------------------------
+           ESTILOS GENERALES
+        ------------------------ */
+
+        /* El * selecciona TODOS los elementos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* body es todo el contenido visible */
+        body {
+            background-color: #1e1e2f;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        /* ------------------------
+           BARRA DE NAVEGACIÓN
+        ------------------------ */
+
+        nav {
+            background-color: #292944;
+
+            /* Flex acomoda los elementos fácilmente */
+            display: flex;
+
+            /* Espacio entre el logo y los enlaces */
+            justify-content: space-between;
+
+            /* Centra verticalmente */
+            align-items: center;
+
+            padding: 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        /* Cuando pasas el mouse */
+        nav a:hover {
+            color: cyan;
+        }
+
+        /* ------------------------
+           SECCIÓN PRINCIPAL
+        ------------------------ */
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        button {
+            background: cyan;
+            color: black;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 10px;
+
+            /* Cambia el cursor */
+            cursor: pointer;
+
+            /* Hace que la animación sea suave */
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            background: rgb(0, 180, 180);
+        }
+
+        /* ------------------------
+           TARJETAS
+        ------------------------ */
+
+        .contenedor {
+            display: flex;
+
+            /* Centra las tarjetas */
+            justify-content: center;
+
+            /* Espacio entre ellas */
+            gap: 25px;
+
+            padding: 40px;
+
+            /* Permite que bajen si la pantalla es pequeña */
+            flex-wrap: wrap;
+        }
+
+        .tarjeta {
+            background: #2d2d4d;
+            width: 250px;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+
+            transition: 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-10px);
+        }
+
+        .tarjeta h2 {
+            margin-bottom: 15px;
+        }
+
+        .tarjeta p {
+            margin-bottom: 20px;
+        }
+
+        /* ------------------------
+           PIE DE PÁGINA
+        ------------------------ */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #292944;
+            margin-top: 40px;
+        }
